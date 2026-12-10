@@ -9,7 +9,7 @@
 const envUrl = typeof import.meta !== 'undefined' && import.meta.env ? import.meta.env.VITE_SITE_URL : '';
 
 export const SITE = {
-  name: 'Voltéo',
+  name: 'Hybervolt',
   // Domaine À CONFIRMER : remplacez via la variable d'environnement VITE_SITE_URL.
   url: (envUrl || 'https://www.volteo.fr').replace(/\/$/, ''),
   tagline: 'Batteries hybrides, partout en France',
