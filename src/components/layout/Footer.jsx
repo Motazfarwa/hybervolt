@@ -27,7 +27,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="site-footer__title">Voltéo</p>
+            <p className="site-footer__title">HyberVolt</p>
             <ul>
               <li><Link to="/batterie-hybride/">Catalogue</Link></li>
               <li><Link to="/services/">Nos services</Link></li>
