@@ -28,7 +28,7 @@ export default function About() {
   return (
     <>
       <Seo
-        title="À propos de Voltéo : experts en batteries hybrides"
+        title="À propos de HyberVolt : experts en batteries hybrides"
         description="Experts en batteries hybrides depuis plus de 10 ans : diagnostic, choix de la batterie adaptée et remplacement, avec un accompagnement professionnel."
         path="/a-propos/"
         jsonLd={[breadcrumbSchema(CRUMBS), organizationSchema()]}
@@ -38,7 +38,7 @@ export default function About() {
         <Breadcrumbs items={CRUMBS} />
         <h1>Experts en batteries hybrides depuis plus de 10 ans</h1>
         <p className="lead">
-          Voltéo accompagne les conducteurs de véhicules hybrides partout en France : diagnostic, choix de la batterie adaptée et remplacement, avec un
+          HyberVolt accompagne les conducteurs de véhicules hybrides partout en France : diagnostic, choix de la batterie adaptée et remplacement, avec un
           interlocuteur qui maîtrise son sujet.
         </p>
       </div>
