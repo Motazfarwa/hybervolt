@@ -41,23 +41,34 @@ export default function Contact() {
           <aside className="contact-aside">
             <div className="card">
               <h2 style={{ fontSize: '1.05rem' }}>Coordonnées</h2>
+                            {phone && (
+                <div className="contact-line">
+                  <span className="icon-chip"><Icon name="phone" /></span>
+                  <div><strong>Téléphone</strong><a href={`tel:${phone}`} data-track="phone_click">{phoneDisplay || phone}</a></div>
+                </div>
+              )}
+              {email && (
+                <div className="contact-line">
+                  <span className="icon-chip"><Icon name="mail" /></span>
+                  <div><strong>E-mail</strong><a href={`mailto:${email}`}>{email}</a></div>
+                </div>
+              )}
+              {address && (
+                <div className="contact-line">
+                  <span className="icon-chip"><Icon name="pin" /></span>
+                  <div><strong>Adresse</strong>{`${address.street}, ${address.postalCode} ${address.city}`}</div>
+                </div>
+              )}
+              {hours && (
+                <div className="contact-line">
+                  <span className="icon-chip"><Icon name="clock" /></span>
+                  <div><strong>Horaires</strong>{hours}</div>
+                </div>
+              )}
               <div className="contact-line">
-                <span className="icon-chip"><Icon name="phone" /></span>
-                <div><strong>Téléphone</strong>{phone ? <a href={`tel:${phone}`} data-track="phone_click">{phoneDisplay || phone}</a> : <Value value={null} />}</div>
+                <span className="icon-chip"><Icon name="document" /></span>
+                <div><strong>Devis personnalisé</strong><Link to="/devis/">Faire une demande de devis en ligne</Link></div>
               </div>
-              <div className="contact-line">
-                <span className="icon-chip"><Icon name="mail" /></span>
-                <div><strong>E-mail</strong>{email ? <a href={`mailto:${email}`}>{email}</a> : <Value value={null} />}</div>
-              </div>
-              <div className="contact-line">
-                <span className="icon-chip"><Icon name="pin" /></span>
-                <div><strong>Adresse</strong><Value value={address && `${address.street}, ${address.postalCode} ${address.city}`} /></div>
-              </div>
-              <div className="contact-line">
-                <span className="icon-chip"><Icon name="clock" /></span>
-                <div><strong>Horaires</strong><Value value={hours} /></div>
-              </div>
-            </div>
           </aside>
         </div>
       </section>
