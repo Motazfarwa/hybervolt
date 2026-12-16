@@ -9,6 +9,7 @@ import ProductCard from '../components/catalog/ProductCard.jsx';
 import FaqList from '../components/ui/FaqList.jsx';
 import CtaBand from '../components/ui/CtaBand.jsx';
 import GoogleReviews from '../components/ui/GoogleReviews.jsx';
+import TrustBar from '../components/ui/TrustBar.jsx';
 import { productBySlug } from '../data/products.js';
 import { faqById } from '../data/faq.js';
 import { ARTICLES } from '../data/articles.js';
@@ -69,7 +70,7 @@ export default function Home() {
           <VehicleSelector />
         </div>
       </section>
-
+        <TrustBar />
       <section className="section" id="marques" aria-labelledby="brands-title">
         <div className="container">
           <div className="section-head">
