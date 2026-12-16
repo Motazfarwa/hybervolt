@@ -88,8 +88,8 @@ export default function BrandPage() {
                       <th scope="row">{p ? <Link to={p.path}>{brand.name} {v.name}</Link> : `${brand.name} ${v.name}`}</th>
                       <td className="hide-sm">{v.generation}</td>
                       <td className="tnum">{formatYears(v.years)}</td>
-                      <td>{p ? p.chemistry : <Pending>À identifier</Pending>}</td>
-                      <td><Pending /></td>
+                      <td>{p ? p.chemistry : <Pending>Selon version</Pending>}</td>
+                      <td><Pending>Sur devis</Pending></td>
                       <td style={{ textAlign: 'right' }}>
                         {p ? (
                           <Link className="link-arrow" to={p.path}>Voir la fiche <Icon name="arrowRight" size={14} /></Link>
