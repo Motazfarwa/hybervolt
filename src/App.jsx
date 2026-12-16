@@ -11,6 +11,7 @@ import Blog from './pages/Blog.jsx';
 import ArticlePage from './pages/ArticlePage.jsx';
 import Contact from './pages/Contact.jsx';
 import Quote from './pages/Quote.jsx';
+import QuoteThanks from './pages/QuoteThanks.jsx';
 import LegalNotice from './pages/legal/LegalNotice.jsx';
 import Privacy from './pages/legal/Privacy.jsx';
 import Terms from './pages/legal/Terms.jsx';
@@ -31,6 +32,7 @@ export default function App() {
         <Route path="conseils/:slug" element={<ArticlePage />} />
         <Route path="contact" element={<Contact />} />
         <Route path="devis" element={<Quote />} />
+        <Route path="devis/merci" element={<QuoteThanks />} />
         <Route path="mentions-legales" element={<LegalNotice />} />
         <Route path="politique-de-confidentialite" element={<Privacy />} />
         <Route path="cgv" element={<Terms />} />
