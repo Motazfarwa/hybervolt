@@ -27,7 +27,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <Link to="/" className="site-header__logo" aria-label="Voltéo – accueil">
+        <Link to="/" className="site-header__logo" aria-label="HyberVolt – accueil">
           <Logo />
         </Link>
 
