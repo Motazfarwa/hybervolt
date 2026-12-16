@@ -41,10 +41,9 @@ export default function Footer() {
           <div>
             <p className="site-footer__title">Contact</p>
             <ul>
-              <li>{phone ? <a href={`tel:${phone}`}>{phoneDisplay || phone}</a> : <Pending>Téléphone à compléter</Pending>}</li>
-              <li>{email ? <a href={`mailto:${email}`}>{email}</a> : <Pending>E-mail à compléter</Pending>}</li>
-              <li>{address ? `${address.street}, ${address.postalCode} ${address.city}` : <Pending>Adresse à compléter</Pending>}</li>
-              <li><Link to="/contact/">Formulaire de contact</Link></li>
+              {phone && <li><a href={`tel:${phone}`}>{phoneDisplay || phone}</a></li>}
+              {email && <li><a href={`mailto:${email}`}>{email}</a></li>}
+              {address && <li>{`${address.street}, ${address.postalCode} ${address.city}`}</li>}
             </ul>
           </div>
         </div>
