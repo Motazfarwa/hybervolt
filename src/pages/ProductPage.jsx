@@ -61,7 +61,7 @@ export default function ProductPage() {
         <div className="product">
           <div className="product__media">
             <BatteryVisual product={product} />
-            <p className="product__media-note">Illustration non contractuelle. Photos réelles du produit à venir.</p>
+            <p className="product__media-note">Illustration non contractuelle.</p>
           </div>
 
           <div>
@@ -85,11 +85,11 @@ export default function ProductPage() {
                 <div className="offer-row" key={o.condition}>
                   <span className="offer-row__name">Batterie {o.label.toLowerCase()}</span>
                   <span className="tnum" style={{ fontWeight: 800, fontSize: '1.15rem' }}>
-                    {typeof o.price === 'number' ? `${formatPrice(o.price)} TTC` : <Pending>Prix à compléter</Pending>}
+                    {typeof o.price === 'number' ? `${formatPrice(o.price)} TTC` : <Pending>Prix sur devis</Pending>}
                   </span>
                   <div className="offer-row__meta">
-                    <span><Icon name="shield" size={14} /> Garantie : <Value value={o.warranty} /></span>
-                    <span><Icon name="clock" size={14} /> Disponibilité : <Value value={o.availability} /></span>
+                    <span><Icon name="shield" size={14} /> Garantie : <Value value={o.warranty}>précisée sur le devis</Value></span>
+                    <span><Icon name="clock" size={14} /> Disponibilité : <Value value={o.availability}>sur demande</Value></span>
                   </div>
                 </div>
               ))}
@@ -110,13 +110,13 @@ export default function ProductPage() {
               )}
             </div>
             <p style={{ marginTop: 10, fontSize: 'var(--fs-xs)', color: 'var(--muted)' }}>
-              Achat en ligne : <Pending>Bientôt disponible</Pending>
+              Devis personnalisé selon votre véhicule, sans engagement.
             </p>
 
             <ul className="product__assurance">
               <li><Icon name="checkCircle" size={18} /> Compatibilité vérifiée avant commande (immatriculation ou VIN)</li>
-              <li><Icon name="truck" size={18} /> Livraison ou retrait : <Value value={SITE.commerce.delivery}>modalités à compléter</Value></li>
-              <li><Icon name="swap" size={18} /> Reprise de l’ancienne batterie : <Value value={SITE.commerce.exchange}>conditions à compléter</Value></li>
+              <li><Icon name="truck" size={18} /> Livraison ou retrait : <Value value={SITE.commerce.delivery}>modalités précisées sur le devis</Value></li>
+              <li><Icon name="swap" size={18} /> Reprise de l’ancienne batterie : <Value value={SITE.commerce.exchange}>conditions précisées sur le devis</Value></li>
               <li><Icon name="wrench" size={18} /> Pose par un professionnel habilité haute tension</li>
             </ul>
           </div>
@@ -130,7 +130,7 @@ export default function ProductPage() {
                 {product.specs.map((s) => (
                   <div key={s.label}>
                     <dt>{s.label}</dt>
-                    <dd className="tnum"><Value value={s.value} /></dd>
+                    <dd className="tnum"><Value value={s.value}>Communiqué sur devis</Value></dd>
                   </div>
                 ))}
               </dl>
