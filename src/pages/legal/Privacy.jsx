@@ -5,7 +5,7 @@ export default function Privacy() {
   return (
     <LegalLayout
       title="Politique de confidentialité"
-      description="Comment Voltéo collecte, utilise et protège vos données personnelles, conformément au RGPD."
+      description="Comment HyberVolt collecte, utilise et protège vos données personnelles, conformément au RGPD."
       path="/politique-de-confidentialite/"
     >
       <h2>Responsable du traitement</h2>
