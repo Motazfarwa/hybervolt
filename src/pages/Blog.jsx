@@ -15,7 +15,7 @@ export default function Blog() {
     <>
       <Seo
         title="Conseils batterie hybride : symptômes, prix, remplacement"
-        description="Guides Voltéo pour comprendre votre batterie hybride : signes d’usure, neuf ou reconditionné, NiMH ou lithium-ion, référence, prix et étapes du remplacement."
+        description="Guides HyberVolt pour comprendre votre batterie hybride : signes d’usure, neuf ou reconditionné, NiMH ou lithium-ion, référence, prix et étapes du remplacement."
         path="/conseils/"
         jsonLd={[breadcrumbSchema(CRUMBS)]}
       />
