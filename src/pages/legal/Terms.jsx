@@ -7,7 +7,7 @@ export default function Terms() {
     <LegalLayout
       title="Conditions générales de vente"
       seoTitle="Conditions générales de vente (CGV)"
-      description="Conditions générales de vente Voltéo : commande, prix, paiement, livraison, rétractation, garanties."
+      description="Conditions générales de vente HyberVolt : commande, prix, paiement, livraison, rétractation, garanties."
       path="/cgv/"
     >
       <h2>1. Objet</h2>
