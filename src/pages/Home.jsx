@@ -35,7 +35,7 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Batterie hybride : vente et remplacement partout en France | Voltéo"
+        title="Batterie hybride : vente et remplacement partout en France | HyberVolt"
         description="Trouvez la batterie hybride de votre Toyota, Lexus, Honda, Peugeot, Citroën, DS ou Porsche. Sélection par véhicule, fiches techniques claires et devis personnalisé."
         path="/"
         jsonLd={[organizationSchema(), websiteSchema(), faqSchema(HOME_FAQ)]}
@@ -49,7 +49,7 @@ export default function Home() {
               La batterie hybride qu’il faut à <em>votre</em> voiture.
             </h1>
             <p className="hero__lead">
-              Voltéo vous aide à identifier la batterie de traction de votre véhicule hybride, à comparer les options neuves et reconditionnées, puis à
+              HyberVolt vous aide à identifier la batterie de traction de votre véhicule hybride, à comparer les options neuves et reconditionnées, puis à
               obtenir un devis clair.
             </p>
             <div className="hero__actions hero__actions--single">
@@ -103,7 +103,7 @@ export default function Home() {
       <section className="section" aria-labelledby="benefits-title">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">L’approche Voltéo</span>
+            <span className="eyebrow">L’approche HyberVolt</span>
             <h2 id="benefits-title">Un achat technique, rendu simple</h2>
             <p className="lead">Une batterie hybride est une pièce coûteuse et très spécifique. Notre rôle : vous éviter l’erreur de référence et les mauvaises surprises.</p>
           </div>
@@ -126,7 +126,7 @@ export default function Home() {
       <section className="section section--ink" id="comment-ca-marche" aria-labelledby="steps-title">
         <div className="container">
           <div className="section-head">
-            <span className="eyebrow">Le parcours Voltéo</span>
+            <span className="eyebrow">Le parcours HyberVolt</span>
             <h2 id="steps-title">De votre véhicule à la batterie posée, en 4 étapes</h2>
           </div>
           <ol className="steps">
