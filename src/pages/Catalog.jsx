@@ -51,7 +51,7 @@ export default function Catalog() {
   const itemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Catalogue des batteries hybrides Voltéo',
+    name: 'Catalogue des batteries hybrides HyberVolt',
     numberOfItems: PRODUCTS.length,
     itemListElement: PRODUCTS.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE.url}${p.path}`, name: p.name })),
   };
