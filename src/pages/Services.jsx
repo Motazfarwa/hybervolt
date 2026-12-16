@@ -34,7 +34,6 @@ export default function Services() {
             <article className="card service-card" key={s.slug} id={s.slug}>
               <div className="service-card__head">
                 <span className="icon-chip"><Icon name={s.icon} size={22} /></span>
-                {!s.confirmed && <Pending>Service à confirmer</Pending>}
               </div>
               <h2>{s.title}</h2>
               <p>{s.summary}</p>
