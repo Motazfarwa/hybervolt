@@ -20,7 +20,7 @@ export const FAQ = [
     id: 'neuve-reconditionnee',
     category: 'Produits',
     q: 'Quelle différence entre une batterie neuve et une batterie reconditionnée ?',
-    a: "Une batterie neuve est composée uniquement de modules neufs. Une batterie reconditionnée est une batterie d'origine contrôlée, dont les modules faibles ont été remplacés et l'ensemble rééquilibré. Le reconditionné coûte généralement moins cher ; le neuf offre en principe une durée de vie plus longue. Les conditions exactes de chaque offre Voltéo sont précisées sur les fiches produits.",
+    a: "Une batterie neuve est composée uniquement de modules neufs. Une batterie reconditionnée est une batterie d'origine contrôlée, dont les modules faibles ont été remplacés et l'ensemble rééquilibré. Le reconditionné coûte généralement moins cher ; le neuf offre en principe une durée de vie plus longue. Les conditions exactes de chaque offre HyberVolt sont précisées sur les fiches produits.",
   },
   {
     id: 'pose',
@@ -32,7 +32,7 @@ export const FAQ = [
     id: 'garantie',
     category: 'Garantie',
     pending: true,
-    q: 'Quelle garantie accompagne les batteries Voltéo ?',
+    q: 'Quelle garantie accompagne les batteries HyberVolt ?',
     a: 'La durée et les conditions de garantie de chaque type de batterie seront indiquées ici et sur chaque fiche produit. Information à confirmer.',
   },
   {
