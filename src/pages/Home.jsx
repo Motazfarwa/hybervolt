@@ -157,20 +157,13 @@ export default function Home() {
                 <h3>{o.title}</h3>
                 <p style={{ margin: 0, color: 'var(--muted)', fontSize: 'var(--fs-sm)' }}>{o.text}</p>
                 <dl>
-                  <div><dt>Garantie</dt><dd><Pending /></dd></div>
+                  <div><dt>Garantie</dt><dd><Pending>Précisée sur le devis</Pending></dd></div>
                   <div><dt>Prix</dt><dd><Pending /></dd></div>
-                  <div><dt>Délai</dt><dd><Pending /></dd></div>
+                  <div><dt>Délai</dt><dd><Pending>Selon disponibilité</Pending></dd></div>
                 </dl>
               </div>
             ))}
           </div>
-          {!SITE.commerce.delivery && (
-            <div style={{ marginTop: 20 }}>
-              <Notice>
-                <p>Les conditions de livraison, de retrait et de reprise de l’ancienne batterie seront précisées prochainement.</p>
-              </Notice>
-            </div>
-          )}
         </div>
       </section>
 
