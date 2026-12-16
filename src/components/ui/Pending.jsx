@@ -2,12 +2,8 @@ import Icon from './Icon.jsx';
 import { PENDING } from '../../data/site.js';
 
 /** Repère visuel d'une information commerciale non encore fournie. */
-export function Pending({ children = PENDING, title = 'Information non encore confirmée par HyberVolt' }) {
-  return (
-    <span className="pending" title={title}>
-      {children}
-    </span>
-  );
+export function Pending({ children = PENDING }) {
+  return <span className="on-quote">{children}</span>;
 }
 
 /** Affiche la valeur si elle existe, sinon le repère « À compléter ». */
