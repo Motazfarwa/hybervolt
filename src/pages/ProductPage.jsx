@@ -49,7 +49,7 @@ export default function ProductPage() {
     <>
       <Seo
         title={seoTitle}
-        description={`Batterie hybride ${product.brandName} ${product.model} ${yearsLabel}, neuve ou reconditionnée : caractéristiques, véhicules concernés et devis Voltéo.`}
+        description={`Batterie hybride ${product.brandName} ${product.model} ${yearsLabel}, neuve ou reconditionnée : caractéristiques, véhicules concernés et devis HyberVolt.`}
         path={product.path}
         type="product"
         jsonLd={[breadcrumbSchema(crumbs), productSchema(product), faqSchema(faqs)]}
