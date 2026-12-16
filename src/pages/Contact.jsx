@@ -17,8 +17,8 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contacter Voltéo"
-        description="Une question sur une batterie hybride, une compatibilité ou une commande ? Contactez Voltéo par formulaire. Réponse personnalisée."
+        title="Contacter HyberVolt"
+        description="Une question sur une batterie hybride, une compatibilité ou une commande ? Contactez HyberVolt par formulaire. Réponse personnalisée."
         path="/contact/"
         jsonLd={[breadcrumbSchema(CRUMBS)]}
       />
