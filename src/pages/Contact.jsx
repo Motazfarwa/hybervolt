@@ -68,7 +68,8 @@ export default function Contact() {
               <div className="contact-line">
                 <span className="icon-chip"><Icon name="document" /></span>
                 <div><strong>Devis personnalisé</strong><Link to="/devis/">Faire une demande de devis en ligne</Link></div>
-              </div>
+                </div>
+            </div>
           </aside>
         </div>
       </section>
