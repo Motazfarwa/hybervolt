@@ -17,7 +17,7 @@ export default function Services() {
     <>
       <Seo
         title="Remplacement de batterie hybride, diagnostic et devis"
-        description="Vente de batteries hybrides, échange standard, diagnostic, remplacement par un professionnel habilité et devis personnalisé : découvrez les services Voltéo."
+        description="Vente de batteries hybrides, échange standard, diagnostic, remplacement par un professionnel habilité et devis personnalisé : découvrez les services HyberVolt."
         path="/services/"
         jsonLd={[breadcrumbSchema(CRUMBS)]}
       />
@@ -25,7 +25,7 @@ export default function Services() {
       <div className="container page-hero">
         <Breadcrumbs items={CRUMBS} />
         <h1>Nos services autour de la batterie hybride</h1>
-        <p className="lead">De l’identification de la pièce jusqu’à sa pose, voici comment Voltéo vous accompagne. Certains services sont en cours de mise en place.</p>
+        <p className="lead">De l’identification de la pièce jusqu’à sa pose, voici comment HyberVolt vous accompagne. Certains services sont en cours de mise en place.</p>
       </div>
 
       <section className="container" style={{ paddingBottom: 'clamp(48px, 7vw, 96px)' }}>
