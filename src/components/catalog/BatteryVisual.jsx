@@ -54,7 +54,7 @@ export default function BatteryVisual({ product, compact = false }) {
         {voltage || (isLi ? 'Li-ion' : 'NiMH')}
       </text>
 
-      {/* éclair Voltéo */}
+      {/* éclair HyberVolt */}
       <path d="M200 28l-14 20h10l-4 14 16-22h-10l6-12z" fill="#d7f25c" />
     </svg>
   );
