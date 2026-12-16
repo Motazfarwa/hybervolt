@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import Field from './Field.jsx';
 import FormSuccess from './FormSuccess.jsx';
 import useForm from './useForm.js';
@@ -37,13 +37,10 @@ const SCHEMA = {
   brand: [rules.required('Choisissez la marque du véhicule.')],
   vehicle: [rules.required('Choisissez le modèle.')],
   modelOther: [(v, all) => (all.vehicle === OTHER && !String(v).trim() ? 'Précisez le modèle.' : null)],
-  year: [rules.required('Indiquez l’année du véhicule.'), rules.year()],
-  plate: [rules.plateFr()],
-  vin: [rules.vin()],
-  name: [rules.required('Indiquez votre nom.'), rules.minLength(2, 'Nom trop court.')],
-  phone: [rules.required('Un numéro permet de vous rappeler rapidement.'), rules.phoneFr()],
-  email: [rules.required('Indiquez votre e-mail.'), rules.email()],
-  postcode: [rules.postcode()],
+  year: [rules.required('Indiquez l’année du véhicule.')],
+  name: [rules.required('Indiquez votre nom.')],
+  phone: [rules.required('Indiquez votre téléphone.')],
+  email: [rules.required('Indiquez votre e-mail.')],
   consent: [rules.checked('Votre accord est nécessaire pour traiter la demande.')],
 };
 
@@ -54,6 +51,17 @@ const SCHEMA = {
 export default function QuoteForm({ prefill }) {
   const f = useForm({ initial: INITIAL, schema: SCHEMA, type: 'quote' });
   const { values, errors, bind, setFields } = f;
+  const navigate = useNavigate();
+  const delivered = f.status === 'done' && f.result?.delivered;
+
+  // Demande bien reçue : on passe à la page de remerciement.
+  useEffect(() => {
+    if (!delivered) return;
+    navigate('/devis/merci/', {
+      state: { reference: f.result.reference, firstName: values.name.trim().split(' ')[0], vehicle: describeVehicle(values) },
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [delivered]);
 
   useEffect(() => {
     if (!prefill) return;
@@ -72,7 +80,8 @@ export default function QuoteForm({ prefill }) {
 
   const product = values.product ? productBySlug(values.product) : null;
   const models = values.brand && values.brand !== OTHER ? vehiclesByBrand(values.brand) : [];
-
+  
+  if (delivered) return null;
   if (f.status === 'done') {
     return (
       <FormSuccess
@@ -144,7 +153,7 @@ export default function QuoteForm({ prefill }) {
         </Field>
 
         <Field label="Année" error={errors.year}>
-          <input className="input tnum" inputMode="numeric" maxLength={4} placeholder="ex. 2014" autoComplete="off" {...bind('year')} />
+          <input className="input tnum" placeholder="ex. 2014" autoComplete="off" {...bind('year')} />
         </Field>
       </div>
 
@@ -156,10 +165,10 @@ export default function QuoteForm({ prefill }) {
 
       <div className="form__row">
         <Field label="Immatriculation du véhicule" optional hint="Case A de la carte grise, par exemple AB-123-CD." error={errors.plate}>
-          <input className="input" autoComplete="off" maxLength={12} placeholder="AB-123-CD" style={{ textTransform: 'uppercase' }} {...bind('plate')} />
+          <input className="input" autoComplete="off" placeholder="AB-123-CD" style={{ textTransform: 'uppercase' }} {...bind('plate')} />
         </Field>
         <Field label="Numéro VIN" optional hint="17 caractères, en case E de la carte grise." error={errors.vin}>
-          <input className="input" autoComplete="off" maxLength={20} style={{ textTransform: 'uppercase' }} {...bind('vin')} />
+          <input className="input" autoComplete="off" style={{ textTransform: 'uppercase' }} {...bind('vin')} />
         </Field>
       </div>
 
@@ -174,10 +183,10 @@ export default function QuoteForm({ prefill }) {
 
       <div className="form__row">
         <Field label="E-mail" error={errors.email}>
-          <input className="input" type="email" autoComplete="email" {...bind('email')} />
+          <input className="input" type="text" autoComplete="email" {...bind('email')} />
         </Field>
         <Field label="Code postal" optional hint="Pour vous proposer la solution la plus proche de chez vous." error={errors.postcode}>
-          <input className="input tnum" inputMode="numeric" maxLength={5} autoComplete="postal-code" {...bind('postcode')} />
+          <input className="input tnum" autoComplete="postal-code" {...bind('postcode')} />
         </Field>
       </div>
 
