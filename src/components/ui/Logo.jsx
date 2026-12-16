@@ -1,5 +1,5 @@
 /**
- * Logo Voltéo : un monogramme « V » dont la barre droite devient un éclair,
+ * Logo HyberVolt : un monogramme « V » dont la barre droite devient un éclair,
  * suivi du nom. Le « é » est rendu dans la couleur d'accent.
  */
 export default function Logo({ inverted = false, height = 30 }) {
