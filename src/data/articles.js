@@ -1,6 +1,6 @@
 /**
  * Articles « Conseils ». Contenu éditorial original, d'ordre général.
- * Aucun article ne mentionne de prix, de garantie ou de condition commerciale Voltéo.
+ * Aucun article ne mentionne de prix, de garantie ou de condition commerciale HyberVolt.
  * Blocs : { t: 'p' | 'h2' | 'h3' | 'ul' | 'note', c: string | string[] }
  */
 export const ARTICLES = [
