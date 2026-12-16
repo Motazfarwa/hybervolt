@@ -18,11 +18,6 @@ export default function LegalLayout({ title, seoTitle, description, path, childr
       </div>
       <div className="container" style={{ paddingBottom: 'clamp(48px, 7vw, 96px)' }}>
         <div className="legal">
-          <Notice>
-            <p>
-              Modèle de document à compléter avec les informations de l’entreprise et à faire valider par un professionnel du droit avant mise en ligne.
-            </p>
-          </Notice>
           {children}
         </div>
       </div>
@@ -36,7 +31,7 @@ export function InfoList({ items }) {
       {items.map(([label, value]) => (
         <div key={label}>
           <dt>{label}</dt>
-          <dd><Value value={value} /></dd>
+          <dd><Value value={value}>—</Value></dd>
         </div>
       ))}
     </dl>
