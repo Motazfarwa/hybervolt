@@ -17,7 +17,6 @@ export default function FaqList({ items, headingLevel = 3 }) {
           </summary>
           <div className="faq-item__answer">
             <p>{f.a}</p>
-            {f.pending && <Pending>Information à confirmer</Pending>}
           </div>
         </details>
       ))}
