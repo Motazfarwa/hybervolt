@@ -7,7 +7,7 @@ export default function LegalNotice() {
   return (
     <LegalLayout
       title="Mentions légales"
-      description="Mentions légales du site Voltéo : éditeur, directeur de la publication, hébergeur, propriété intellectuelle."
+      description="Mentions légales du site HyberVolt : éditeur, directeur de la publication, hébergeur, propriété intellectuelle."
       path="/mentions-legales/"
     >
       <h2>Éditeur du site</h2>
