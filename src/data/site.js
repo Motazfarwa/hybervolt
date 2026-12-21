@@ -16,9 +16,9 @@ export const SITE = {
   locale: 'fr_FR',
 
   contact: {
-    phone: null, // ex. '+33 1 23 45 67 89'
-    phoneDisplay: null, // ex. '01 23 45 67 89'
-    email: null,
+    phone: '+33756828088',
+    phoneDisplay: '07 56 82 80 88',
+    email: 'hybervolt@gmail.com',
     address: null, // { street, postalCode, city }
     hours: null, // ex. 'Du lundi au vendredi, 9h–18h'
   },
