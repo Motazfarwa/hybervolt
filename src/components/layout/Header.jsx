@@ -70,12 +70,6 @@ export default function Header() {
           </div>
         </nav>
 
-        <a className="btn btn--secondary btn--sm site-header__cta site-header__phone" href={`tel:${SITE.contact.phone}`} data-track="phone_click" aria-label={`Appeler le ${SITE.contact.phoneDisplay}`}>
-          <Icon name="phone" size={16} /> <span className="site-header__phone-num">{SITE.contact.phoneDisplay}</span>
-        </a>
-        <Link className="btn btn--primary btn--sm site-header__cta" to="/devis/">
-          Demander un devis
-        </Link>
       </div>
     </header>
   );
