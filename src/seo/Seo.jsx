@@ -19,7 +19,7 @@ export function buildHead({ title, description, path = '/', image, type = 'websi
     title: fullTitle,
     meta: [
       { name: 'description', content: description },
-      { name: 'robots', content: noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large' },
+      { name: 'robots', content: noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large' },
       { property: 'og:type', content: type },
       { property: 'og:site_name', content: SITE.name },
       { property: 'og:locale', content: SITE.locale },
