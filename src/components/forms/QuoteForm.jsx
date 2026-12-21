@@ -68,6 +68,10 @@ export default function QuoteForm({ prefill }) {
     const patch = {};
     const v = prefill.vehicule && VEHICLES.find((x) => x.id === prefill.vehicule);
     if (prefill.marque && getBrand(prefill.marque)) patch.brand = prefill.marque;
+    if (prefill.marque === OTHER) {
+      patch.brand = OTHER;
+      patch.vehicle = OTHER;
+    }
     if (v) {
       patch.brand = v.brand;
       patch.vehicle = v.id;
@@ -127,7 +131,7 @@ export default function QuoteForm({ prefill }) {
           <select
             className="select"
             {...bind('brand')}
-            onChange={(e) => setFields({ brand: e.target.value, vehicle: '', modelOther: '', product: '' })}
+            onChange={(e) => setFields({ brand: e.target.value, vehicle: e.target.value === OTHER ? OTHER : '', modelOther: '', product: '' })}
           >
             <option value="">Choisir</option>
             {BRANDS.map((b) => (
