@@ -54,9 +54,14 @@ export default function Home() {
               obtenir un devis clair.
             </p>
             <div className="hero__actions hero__actions--single">
-              <Link className="btn btn--volt btn--xl" to="/devis/" data-track="quote_cta">
-                Demander un devis <Icon name="arrowRight" size={22} />
-              </Link>
+              <div className="hero__buttons">
+                <Link className="btn btn--volt btn--xl" to="/devis/" data-track="quote_cta">
+                  Demander un devis <Icon name="arrowRight" size={22} />
+                </Link>
+                <a className="btn btn--ghost-light btn--xl" href={`tel:${SITE.contact.phone}`} data-track="phone_click">
+                  <Icon name="phone" size={20} /> {SITE.contact.phoneDisplay}
+                </a>
+              </div>
               <p className="hero__cta-note">
                 <Icon name="clock" size={16} /> Formulaire simple, 2 minutes suffisent
               </p>
