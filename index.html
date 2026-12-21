@@ -5,9 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0E1A2B" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Google Tag Manager (consentement refusé par défaut, accepté via le bandeau cookies) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500 });
+      try { if (localStorage.getItem('hv_consent') === 'granted') gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' }); } catch (e) {}
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-W3HBV2R9');
+      document.addEventListener('click', function (e) { var el = e.target.closest && e.target.closest('[data-track]'); if (el) dataLayer.push({ event: el.getAttribute('data-track'), link_url: el.getAttribute('href') }); });
+    </script>
+    <!-- End Google Tag Manager -->
     <!--head-->
   </head>
   <body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W3HBV2R9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="root"><!--app--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
