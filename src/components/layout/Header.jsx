@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
 import Logo from '../ui/Logo.jsx';
 import Icon from '../ui/Icon.jsx';
+import { SITE } from '../../data/site.js';
 
 export const NAV = [
   { to: '/batterie-hybride/', label: 'Batteries hybrides' },
@@ -31,6 +32,10 @@ export default function Header() {
           <Logo />
         </Link>
 
+        <a className="btn btn--secondary btn--sm site-header__call" href={`tel:${SITE.contact.phone}`} data-track="phone_click" aria-label={`Appeler le ${SITE.contact.phoneDisplay}`}>
+          <Icon name="phone" size={18} />
+        </a>
+
         <button
           type="button"
           className="menu-toggle"
@@ -59,9 +64,15 @@ export default function Header() {
             <Link className="btn btn--secondary btn--block" to="/#selecteur">
               Trouver ma batterie
             </Link>
+            <a className="btn btn--secondary btn--block" href={`tel:${SITE.contact.phone}`} data-track="phone_click">
+              <Icon name="phone" size={18} /> Appeler le {SITE.contact.phoneDisplay}
+            </a>
           </div>
         </nav>
 
+        <a className="btn btn--secondary btn--sm site-header__cta site-header__phone" href={`tel:${SITE.contact.phone}`} data-track="phone_click" aria-label={`Appeler le ${SITE.contact.phoneDisplay}`}>
+          <Icon name="phone" size={16} /> <span className="site-header__phone-num">{SITE.contact.phoneDisplay}</span>
+        </a>
         <Link className="btn btn--primary btn--sm site-header__cta" to="/devis/">
           Demander un devis
         </Link>
