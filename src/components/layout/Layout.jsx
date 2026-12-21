@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Outlet, Link, useLocation } from 'react-router';
 import Header from './Header.jsx';
 import Footer from './Footer.jsx';
+import CookieBanner from '../ui/CookieBanner.jsx';
 import Icon from '../ui/Icon.jsx';
 
 /** Remonte en haut de page à chaque navigation, ou défile vers l'ancre (#selecteur…). */
@@ -30,6 +31,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <Footer />
+     <CookieBanner />
       <div className="mobile-bar" aria-label="Actions rapides">
         <Link className="btn btn--secondary" to="/#selecteur">
           <Icon name="car" size={18} /> Ma batterie
