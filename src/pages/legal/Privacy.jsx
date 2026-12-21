@@ -34,12 +34,12 @@ export default function Privacy() {
       </ul>
 
       <h2>Durées de conservation</h2>
-      <p>Durées à définir et à compléter, par exemple : prospects sans suite, relation client, pièces comptables.</p>
+      <p>Demandes sans suite : 3 ans après le dernier contact. Clients : durée de la relation commerciale, puis 3 ans. Pièces comptables : 10 ans.</p>
 
       <h2>Destinataires</h2>
       <p>
         Les données sont destinées aux seules personnes habilitées de {SITE.name} et, le cas échéant, à ses sous-traitants techniques (hébergement,
-        envoi d’e-mails), liste à compléter. Aucune donnée n’est vendue.
+        envoi d’e-mails). Aucune donnée n’est vendue.
       </p>
 
       <h2>Cookies</h2>
