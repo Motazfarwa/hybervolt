@@ -41,9 +41,12 @@
   color: var(--on-ink-muted);
 }
 .hero__cta-note svg { color: var(--volt); }
+.hero__buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.hero__buttons .btn--ghost-light { box-shadow: none; }
 @media (max-width: 560px) {
   .hero__actions--single { align-items: stretch; }
   .hero__actions--single .btn--xl { width: 100%; }
+  .hero__buttons { flex-direction: column; align-items: stretch; }
   .hero__cta-note { justify-content: center; }
 }
 .hero__points {
