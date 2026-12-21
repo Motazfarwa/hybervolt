@@ -6,6 +6,7 @@ import { vehiclesByBrand, yearsFor, formatYears } from '../../data/vehicles.js';
 import { matchVehicle } from '../../lib/catalog.js';
 import { trackEvent } from '../../lib/leads.js';
 
+const OTHER = '__autre';
 export const quoteQuery = ({ brand, vehicle, year, product }) => {
   const p = new URLSearchParams();
   if (brand) p.set('marque', brand);
@@ -28,7 +29,8 @@ export default function VehicleSelector({ defaultBrand = '', variant = 'hero', h
   const [vehicleId, setVehicleId] = useState('');
   const [year, setYear] = useState('');
 
-  const vehicles = brand ? vehiclesByBrand(brand) : [];
+  const isOther = brand === OTHER;
+  const vehicles = brand && !isOther ? vehiclesByBrand(brand) : [];
   const { vehicle, product } = matchVehicle(vehicleId, year);
   const years = vehicle ? yearsFor(vehicle) : [];
   const done = Boolean(vehicle && year);
@@ -63,6 +65,7 @@ export default function VehicleSelector({ defaultBrand = '', variant = 'hero', h
             {BRANDS.map((b) => (
               <option key={b.slug} value={b.slug}>{b.name}</option>
             ))}
+            <option value={OTHER}>Autre marque</option>
           </select>
         </div>
 
@@ -91,6 +94,18 @@ export default function VehicleSelector({ defaultBrand = '', variant = 'hero', h
         </div>
       </div>
 
+     {isOther && (
+        <div className="selector__result" aria-live="polite">
+          <h3>Votre marque n’est pas dans la liste ?</h3>
+          <p>Indiquez la marque et le modèle de votre véhicule dans la demande de devis : nous recherchons la batterie adaptée et revenons vers vous.</p>
+          <div className="selector__actions">
+            <Link className="btn btn--primary btn--sm" to={`/devis/${quoteQuery({ brand: OTHER })}`}>
+              Demander un devis <Icon name="arrowRight" size={16} />
+            </Link>
+          </div>
+        </div>
+      )}
+      
       {done && (
         <div className="selector__result" aria-live="polite">
           {product ? (
