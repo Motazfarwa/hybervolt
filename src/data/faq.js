@@ -33,14 +33,14 @@ export const FAQ = [
     category: 'Garantie',
     pending: true,
     q: 'Quelle garantie accompagne les batteries HyberVolt ?',
-    a: 'La durée et les conditions de garantie de chaque type de batterie Chaque batterie est garantie. La durée et les conditions de garantie dépendent du type de batterie (reconditionnée ou neuve) et sont indiquées clairement sur votre devis, avant tout engagement.',
+    a: 'La garantie dépend du type de batterie (neuve ou reconditionnée) et est précisée sur votre devis.',
   },
   {
     id: 'livraison',
     category: 'Livraison',
     pending: true,
     q: 'Livrez-vous partout en France ?',
-    a: 'Les modalités de livraison ou de retrait (délai, transporteur, frais) sont précisées sur votre devis selon votre adresse. Les batteries haute tension sont des marchandises réglementées : leur transport suit des règles spécifiques. Information à confirmer.',
+    a: 'Les modalités de livraison ou de retrait (délai, transporteur, frais) sont précisées sur votre devis selon votre adresse. Les batteries haute tension sont des marchandises réglementées : leur transport suit des règles spécifiques.',
   },
   {
     id: 'echange',
