@@ -38,6 +38,11 @@
 .main-nav__link.active { color: var(--accent); }
 
 .site-header__cta { flex-shrink: 0; }
+.main-nav__link { white-space: nowrap; }
+.site-header__phone { margin-left: 8px; }
+@media (max-width: 1360px) { .site-header__phone-num { display: none; } }
+.site-header__call { display: none; }
+@media (max-width: 960px) { .site-header__call { display: inline-flex; margin-left: auto; } .site-header__call + .menu-toggle { margin-left: 8px; } }
 
 .menu-toggle {
   display: none;
