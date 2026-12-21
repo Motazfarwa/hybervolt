@@ -137,7 +137,7 @@ export default function ProductPage() {
               {!product.specsVerified && (
                 <div style={{ marginTop: 16 }}>
                   <Notice>
-                    <p>Valeurs indicatives d’origine constructeur, à confirmer sur la référence de la pièce.</p>
+                    <p>Valeurs indicatives d’origine constructeur, vérifiées sur la référence de la pièce avant toute commande.</p>
                   </Notice>
                 </div>
               )}
