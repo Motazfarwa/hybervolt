@@ -49,7 +49,7 @@ export default function Terms() {
       <h2>7. Droit de rétractation</h2>
       <p>
         Le consommateur dispose en principe d’un délai de quatorze jours pour exercer son droit de rétractation, conformément aux articles L221-18 et
-        suivants du Code de la consommation. Modalités pratiques (retour du produit, frais) à compléter.
+        suivants du Code de la consommation. Les modalités pratiques (retour du produit, frais) sont communiquées sur simple demande.
       </p>
 
       <h2>8. Garanties</h2>
