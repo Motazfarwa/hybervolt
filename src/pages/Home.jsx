@@ -146,7 +146,7 @@ export default function Home() {
           <div className="section-head">
             <span className="eyebrow">Offres et garanties</span>
             <h2 id="warranty-title">Neuve ou reconditionnée : à vous de choisir</h2>
-            <p className="lead">Deux familles de batteries, présentées avec leurs conditions. Les durées de garantie et les tarifs seront publiés ici.</p>
+            <p className="lead">Deux familles de batteries, présentées avec leurs conditions.Les durées de garantie et les tarifs sont précisés sur votre devis.</p>
           </div>
           <div className="offer-grid">
             {[
