@@ -32,7 +32,7 @@ export default function ProductCard({ product, headingLevel = 3 }) {
           ) : (
             <>
               <span>Prix</span>
-              <Pending>À compléter</Pending>
+              <Pending>Sur devis</Pending>
             </>
           )}
         </div>
