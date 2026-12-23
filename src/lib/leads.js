@@ -40,8 +40,10 @@ function toPayload(type, v) {
       name: v.name,
       email: v.email,
       phone: v.phone,
+      city: v.postcode,
       vehicle: v.vehicle,
       request_type: v.subject,
+      details: { 'Code postal': v.postcode },
       message: v.message,
       wants_callback: Boolean(v.phone),
     };
