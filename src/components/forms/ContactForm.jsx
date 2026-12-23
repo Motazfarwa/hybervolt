@@ -46,9 +46,7 @@ export default function ContactForm() {
           </select>
         </Field>
       </div>
-      <Field label="Code postal" optional>
-        <input className="input tnum" autoComplete="postal-code" inputMode="numeric" {...bind('postcode')} />
-      </Field>
+
       <Field label="Code postal" optional>
         <input className="input tnum" autoComplete="postal-code" inputMode="numeric" {...bind('postcode')} />
       </Field>
