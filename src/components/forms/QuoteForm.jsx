@@ -57,9 +57,11 @@ export default function QuoteForm({ prefill }) {
   // Demande bien reçue : on passe à la page de remerciement.
   useEffect(() => {
     if (!delivered) return;
-    navigate('/devis/merci/', {
-      state: { reference: f.result.reference, firstName: values.name.trim().split(' ')[0], vehicle: describeVehicle(values) },
-    });
+    const reference = f.result.reference || '';
+    try {
+      sessionStorage.setItem('thanks', JSON.stringify({ reference, firstName: values.name.trim().split(' ')[0], vehicle: describeVehicle(values) }));
+    } catch { /* stockage bloqué : la page affichera quand même la référence */ }
+    window.location.assign('/devis/merci/?ref=' + encodeURIComponent(reference));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [delivered]);
 
