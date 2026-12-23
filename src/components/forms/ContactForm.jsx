@@ -6,7 +6,7 @@ import { rules } from './validation.js';
 
 const SUBJECTS = ['Question sur une batterie', 'Compatibilité', 'Commande', 'Partenariat garage', 'Autre'];
 
-const INITIAL = { name: '', email: '', phone: '', subject: SUBJECTS[0], vehicle: '', message: '', consent: false };
+const INITIAL = { name: '', email: '', phone: '', postcode: '', subject: SUBJECTS[0], vehicle: '', message: '', consent: false };
 
 const SCHEMA = {
   name: [rules.required('Indiquez votre nom.'), rules.minLength(2, 'Nom trop court.')],
@@ -46,6 +46,12 @@ export default function ContactForm() {
           </select>
         </Field>
       </div>
+      <Field label="Code postal" optional>
+        <input className="input tnum" autoComplete="postal-code" inputMode="numeric" {...bind('postcode')} />
+      </Field>
+      <Field label="Code postal" optional>
+        <input className="input tnum" autoComplete="postal-code" inputMode="numeric" {...bind('postcode')} />
+      </Field>
       <Field label="Véhicule concerné" optional hint="Marque, modèle et année.">
         <input className="input" {...bind('vehicle')} />
       </Field>
