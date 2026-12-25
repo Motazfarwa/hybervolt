@@ -9,7 +9,7 @@ import { SITE } from '../data/site.js';
  */
 export const SeoContext = createContext(null);
 
-const DEFAULT_IMAGE = '/og-volteo.png';
+const DEFAULT_IMAGE = '/og-hybervolt.png';
 
 export function buildHead({ title, description, path = '/', image, type = 'website', noindex = false, jsonLd = [] }) {
   const fullTitle = path === '/' ? title : `${title} | ${SITE.name}`;
