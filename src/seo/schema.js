@@ -81,7 +81,7 @@ export function productSchema(product) {
     '@type': 'Product',
     name: product.name,
     description: `Batterie de traction pour ${product.brandName} ${product.model} (${product.years[0]}–${product.years[1]}). Technologie ${product.chemistry}.`,
-    image: abs(`/og-volteo.png`),
+    image: abs(`/og-hybervolt.png`),
     category: 'Batteries de véhicules hybrides',
     brand: { '@type': 'Brand', name: SITE.name },
     isRelatedTo: product.compatibility.vehicles.map((v) => ({ '@type': 'Car', name: v.label, vehicleModelDate: `${v.years[0]}` })),
@@ -113,6 +113,6 @@ export function articleSchema(article) {
     mainEntityOfPage: abs(`/conseils/${article.slug}/`),
     author: { '@id': `${SITE.url}/#organization` },
     publisher: { '@id': `${SITE.url}/#organization` },
-    image: abs('/og-volteo.png'),
+    image: abs('/og-hybervolt.png'),
   };
 }
