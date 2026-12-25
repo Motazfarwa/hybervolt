@@ -31,9 +31,8 @@ export const FAQ = [
   {
     id: 'garantie',
     category: 'Garantie',
-    pending: true,
     q: 'Quelle garantie accompagne les batteries HyberVolt ?',
-    a: 'La garantie dépend du type de batterie (neuve ou reconditionnée) et est précisée sur votre devis.',
+    a: "Garantie de 12 à 24 mois selon la batterie et l'intervention. La durée exacte figure sur votre devis.",
   },
   {
     id: 'livraison',
